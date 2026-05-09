@@ -1,0 +1,36 @@
+/* Custom Styles for Clinic Management System */
+:root {
+    --primary-color: #0d6efd;
+    --secondary-color: #2c3e50;
+    --bg-light: #f0f2f5;
+}
+
+body {
+    font-family: 'Cairo', sans-serif;
+    background-color: var(--bg-light);
+}
+
+.card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    border: none;
+    padding: 8px 20px;
+    border-radius: 8px;
+}
+
+.table thead th {
+    background-color: #f8f9fa;
+    border-bottom: 2px solid #dee2e6;
+    color: #495057;
+    font-weight: 700;
+}
+
+.badge {
+    padding: 8px 12px;
+    border-radius: 6px;
+}
