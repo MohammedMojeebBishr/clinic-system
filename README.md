@@ -1,52 +1,78 @@
-# نظام إدارة العيادة (Clinic Management System)
 
-نظام بسيط واحترافي لإدارة العيادات الطبية، تم بناؤه باستخدام **PHP Native** و **MySQL**.
-
-## 🚀 المميزات
-- إدارة المرضى (إضافة، حذف، بحث).
-- إدارة الأطباء والأقسام.
-- نظام حجز المواعيد.
-- لوحة تحكم (Dashboard) بإحصائيات سريعة.
-- دعم كامل للغة العربية (RTL).
-- تصميم متجاوب (Responsive) باستخدام Bootstrap 5.
-
-## 🛠️ التقنيات المستخدمة
-- **Backend:** PHP Native (PDO)
-- **Database:** MySQL
-- **Frontend:** HTML, CSS, JavaScript, Bootstrap 5 (RTL)
-- **Icons:** Bootstrap Icons
-
-## 📋 متطلبات التشغيل
-- سيرفر محلي (XAMPP, WAMP, or Apache).
-- PHP version 7.4 أو أعلى.
-- MySQL Database.
-
-## ⚙️ طريقة التثبيت والتشغيل
-1. قم بتحميل المشروع ووضعه في مجلد `htdocs` الخاص بـ XAMPP.
-2. قم بإنشاء قاعدة بيانات جديدة باسم `clinic_system` في `phpMyAdmin`.
-3. قم باستيراد ملف `database.sql` الموجود في المجلد الرئيسي للمشروع.
-4. تأكد من إعدادات الاتصال في ملف `config/config.php`.
-5. افتح المتصفح وتوجه إلى الرابط: `http://localhost/clinic-system/`
-
-## 🔐 بيانات الدخول الافتراضية
-- **اسم المستخدم:** `m`
-- **كلمة المرور:** `123`
-
-## 📁 هيكل المشروع
-- `config/`: ملفات الإعداد والاتصال بقاعدة البيانات.
-- `models/`: الكلاسات الخاصة بالتعامل مع البيانات (CRUD).
-- `views/`: ملفات الواجهة (Header, Footer).
-- `assets/`: ملفات CSS و JS والصور.
-- `index.php`: نقطة الدخول الرئيسية.
-- `dashboard.php`: لوحة التحكم.
-- `login.php`: صفحة تسجيل الدخول.
-
-
-## 👨‍💻 البرمجة والتصميم
-**محمد مجيب بشر**
 
 ---
 
-## 📞 التواصل
-- 967+ 772062777
-- 967+ 782807337
+# Clinic Management System
+
+A simple and professional system for managing medical clinics, built using **Native PHP** and **MySQL**.
+
+---
+
+## 🚀 Features
+
+* Patient management (add, delete, search).
+* Doctors and departments management.
+* Appointment booking system.
+* Dashboard with quick statistics.
+* Full Arabic language support (RTL).
+* Responsive design using Bootstrap 5.
+
+---
+
+## 🛠️ Technologies Used
+
+* **Backend:** Native PHP (PDO)
+* **Database:** MySQL
+* **Frontend:** HTML, CSS, JavaScript, Bootstrap 5 (RTL)
+* **Icons:** Bootstrap Icons
+
+---
+
+## 📋 Requirements
+
+* Local server (XAMPP, WAMP, or Apache).
+* PHP version 7.4 or higher.
+* MySQL Database.
+
+---
+
+## ⚙️ Installation & Setup
+
+1. Download the project and place it inside the `htdocs` folder of XAMPP.
+2. Create a new database named `clinic_system` in phpMyAdmin.
+3. Import the `database.sql` file located in the project root folder.
+4. Configure the database connection in `config/config.php`.
+5. Open your browser and go to:
+   `http://localhost/clinic-system/`
+
+---
+
+## 🔐 Default Login Credentials
+
+* **Username:** `m`
+* **Password:** `123`
+
+---
+
+## 📁 Project Structure
+
+* `config/`: Configuration and database connection files.
+* `models/`: Data handling classes (CRUD operations).
+* `views/`: UI files (Header, Footer).
+* `assets/`: CSS, JS, and image files.
+* `index.php`: Main entry point.
+* `dashboard.php`: Control panel.
+* `login.php`: Login page.
+
+---
+
+## 👨‍💻 Development & Design
+
+**Mohammed Mojeeb Bishr**
+
+---
+
+## 📞 Contact
+
+* +967 772062777
+* +967 782807337
